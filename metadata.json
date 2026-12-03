@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Document AI Chatbot",
+  "description": "Multi-document chatbot for querying uploaded PDF, DOCX, and PPTX files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
